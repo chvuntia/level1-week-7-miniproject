@@ -40,37 +40,42 @@ Result: Fixed and retested successfully.
 
 ## Deployed Pages checks — separate observations
 
-**Actual live URL:** TODO
+**Actual live URL:** https://chvuntia.github.io/level1-week-7-miniproject/
 
-**Browser/version and date:** TODO
+**Browser/version and date:** Browser/version and date: Microsoft Edge 159.0.0.0 — December 14, 2026
 
-**Source-code commit deployed and tested (hash or URL):** TODO
+**Source-code commit deployed and tested (hash or URL):** Source-code commit deployed and tested: 605a38820b9d3237d08f861bc49a53f74ce03758
 
-**Pages source verified:** TODO: `main`, `/ (root)`
+**Pages source verified:** :Pages source verified: main branch, / (root)
 
-**Root landing → mini-project link works:** TODO
+**Root landing → mini-project link works:** Root landing → mini-project link works: PASS — The Mini Project link opens the published Mini Project page.
 
 Test the actual live `/level1-week6/mini-project/` app after Pages succeeds. A local pass or successful push does not prove the live copy works. Record actual observations below. If code changes later, redeploy and rerun affected checks. Commit/push this record; documentation may create a later commit than the source-code deployment you tested.
 
 | Deployed input/check and expected result | Actual deployed observation | Result / repair / retest |
 | --- | --- | --- |
-| Initial load: all three workshops show title plus at least two useful properties and accurate status. | Not yet tested | Not yet tested |
-| One-match title fragment (record exact input): exactly the intended workshop. | Not yet tested | Not yet tested |
-| Multiple-match title fragment (record exact input): at least two intended workshops. | Not yet tested | Not yet tested |
-| Mixed-case known query: same intended results. | Not yet tested | Not yet tested |
-| Known query with leading/trailing spaces: same intended results. | Not yet tested | Not yet tested |
-| No-match query after matching: no stale rows; helpful zero-result status. | Not yet tested | Not yet tested |
-| Empty submit after filtering: all workshops return. | Not yet tested | Not yet tested |
-| Spaces-only submit after filtering: all workshops return. | Not yet tested | Not yet tested |
-| Repeated match/no-match/reset: no duplicate rows; original three-object collection unchanged. | Not yet tested | Not yet tested |
-| Keyboard Tab/Enter: visible focus, no reload, form/input remains usable after results update. | Not yet tested | Not yet tested |
-| Accessibility inspection: visible associated label and polite status are present. | Not yet tested | Not yet tested |
-| 320 px: readable usable form/results; no horizontal scrolling. | Not yet tested | Not yet tested |
-| 1280 px: readable usable form/results; no horizontal scrolling. | Not yet tested | Not yet tested |
-| Browser Console through load/search/reset: no unexpected errors. | Not yet tested | Not yet tested |
+| Initial load: all three workshops show title plus at least two useful properties and accurate status. | tested | Passed |
+| One-match title fragment (record exact input): exactly the intended workshop. |tested | Passed |
+| Multiple-match title fragment (record exact input): at least two intended workshops. | tested | Passed |
+| Mixed-case known query: same intended results. |tested | Passed |
+| Known query with leading/trailing spaces: same intended results. | tested | Passed |
+| No-match query after matching: no stale rows; helpful zero-result status. |tested | Passed |
+| Empty submit after filtering: all workshops return. | tested | passed |
+| Spaces-only submit after filtering: all workshops return. |tested | passed |
+| Repeated match/no-match/reset: no duplicate rows; original three-object collection unchanged. | tested | passed |
+| Keyboard Tab/Enter: visible focus, no reload, form/input remains usable after results update. | tested | passed |
+| Accessibility inspection: visible associated label and polite status are present. | tested | passed |
+| 320 px: readable usable form/results; no horizontal scrolling. | tested | passed |
+| 1280 px: readable usable form/results; no horizontal scrolling. | tested | passed |
+| Browser Console through load/search/reset: no unexpected errors. | tested | passed |
 
 ### Deployment follow-through
 
-- Deployment failure and repair, or no deployment issue observed: TODO
-- Final documentation pushed and latest Pages status/site checked: TODO
-- Known remaining issue, or “no known remaining issue”: TODO
+Deployment failure and repair:
+The deployed page initially displayed only the title. I corrected the deployment issue and retested the live page. All three workshops displayed correctly afterward.
+
+Final documentation pushed and latest Pages status/site checked:
+Pending final documentation commit and push.
+
+Known remaining issue:
+No known remaining issue.
