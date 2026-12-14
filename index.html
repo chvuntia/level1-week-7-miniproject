@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Workshop Finder</title>
+
+  <!-- Connect CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connect JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Currency Workshop Finder</h1>
+    <p>Explore currencies from around the world!</p>
+  </header>
+
+  <!-- Main content -->
+  <main>
+
+    <section>
+      <h2>Find a Workshop</h2>
+
+      <p>
+        Enter a word or topic to search for a workshop.
+        Leave the search empty and submit to see all workshops.
+      </p>
+
+      <!-- Search form -->
+      <form id="workshop-search-form">
+        <label for="workshop-search">Search workshops:</label>
+
+        <input
+          type="text"
+          id="workshop-search"
+          name="workshop-search"
+          placeholder="Example: Chinese"
+        >
+
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <!-- Workshop results -->
+    <section>
+      <h2>Available Workshops</h2>
+
+      <p id="workshop-status" role="status" aria-live="polite">
+        Loading workshops...
+      </p>
+
+      <ul id="workshop-list"></ul>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Learn something new about currencies around the world!</p>
+  </footer>
+
+</body>
+</html>

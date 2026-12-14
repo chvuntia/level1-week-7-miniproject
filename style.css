@@ -1,0 +1,110 @@
+/* TODO: give your own workshop finder a readable responsive layout. */
+/* TODO: visibly style keyboard focus; keep labels and status readable. */
+/* Check 320 px and 1280 px; do not hide overflow to conceal layout problems. */
+
+/* TODO: give your own workshop finder a readable responsive layout. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf5;
+  color: #333333;
+  line-height: 1.6;
+}
+
+header,
+main,
+footer {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  background-color: #f5dfc5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+main {
+  margin-top: 25px;
+}
+
+section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+input {
+  border: 1px solid #888888;
+}
+
+button {
+  border: none;
+  background-color: #b85c20;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #914416;
+}
+
+li {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+}
+
+/* TODO: visibly style keyboard focus; keep labels and status readable. */
+input:focus,
+button:focus {
+  outline: 3px solid #245caa;
+  outline-offset: 3px;
+}
+
+label,
+#workshop-status {
+  font-weight: bold;
+}
+
+/* Check 320 px and 1280 px; do not hide overflow to conceal layout problems. */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  header,
+  section {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
